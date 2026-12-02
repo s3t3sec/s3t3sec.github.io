@@ -29,6 +29,7 @@ pnpm-debug.log*
 # Private study material and original screenshots
 /docs/sources/
 **/included-original-images/
+/redeemer-import/
 
 # Local workspaces and the original banner source file
 /s3t3-temp/
